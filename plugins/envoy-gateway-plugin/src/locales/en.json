@@ -1,0 +1,79 @@
+{
+  "menu": {
+    "group": "Envoy Gateway"
+  },
+  "resources": {
+    "envoyproxies": "Envoy Proxies",
+    "envoyproxy": "EnvoyProxy",
+    "backendtrafficpolicies": "Backend Traffic Policies",
+    "backendtrafficpolicy": "BackendTrafficPolicy",
+    "clienttrafficpolicies": "Client Traffic Policies",
+    "clienttrafficpolicy": "ClientTrafficPolicy",
+    "securitypolicies": "Security Policies",
+    "securitypolicy": "SecurityPolicy",
+    "envoyextensionpolicies": "Envoy Extension Policies",
+    "envoyextensionpolicy": "EnvoyExtensionPolicy",
+    "envoypatchpolicies": "Envoy Patch Policies",
+    "envoypatchpolicy": "EnvoyPatchPolicy",
+    "backends": "Backends",
+    "backend": "Backend"
+  },
+  "fields": {
+    "name": "Name",
+    "namespace": "Namespace",
+    "age": "Age",
+    "targets": "Targets",
+    "features": "Features",
+    "accepted": "Accepted",
+    "provider": "Provider",
+    "replicas": "Replicas",
+    "type": "Type",
+    "patches": "Patches",
+    "priority": "Priority",
+    "endpoints": "Endpoints",
+    "status": "Status",
+    "reason": "Reason",
+    "message": "Message",
+    "ancestor": "Ancestor",
+    "operation": "Operation",
+    "path": "Path",
+    "value": "Value",
+    "address": "Address",
+    "port": "Port",
+    "mergeType": "Merge type"
+  },
+  "sections": {
+    "overview": "Overview",
+    "yaml": "YAML",
+    "events": "Events",
+    "history": "History",
+    "targets": "Targets",
+    "ancestors": "Status by ancestor",
+    "endpoints": "Endpoints",
+    "jsonPatches": "JSON patches",
+    "conditions": "Conditions"
+  },
+  "status": {
+    "accepted": "Accepted",
+    "notAccepted": "Not accepted",
+    "pending": "Pending"
+  },
+  "actions": {
+    "create": "Create",
+    "apply": "Apply",
+    "applying": "Applying…",
+    "cancel": "Cancel"
+  },
+  "list": {
+    "empty": "No resources found in the selected namespace."
+  },
+  "common": {
+    "none": "None",
+    "noStatus": "No status reported yet."
+  },
+  "apply": {
+    "title": "Create {{resource}}",
+    "description": "Edit the namespace and target references in this manifest before applying it.",
+    "failed": "Failed to apply resource."
+  }
+}
